@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.env
+*cookie*
+*cookies*
+*secret*
+*token*
+*password*
+qcc_cookies.json
+!qcc_cookies.example.json
+~$*
+.DS_Store
+Thumbs.db
+*.bak
+
+# Virtual environments
+.venv/
+venv/
+
+# Model and data files
+*.pkl
+*.joblib
+*.pth
+*.xlsx
+*.xls
+*.log
+
+# Output and processed data directories
+outputs/
+models/
+model3/
+result3/
+deployed_models/
+processed/
+logs/
+raw_data/
+private_data/
+real_data/
+production_data/
+
+# Internal sanitization records
+SANITIZATION_CHECKS.txt
+SANITIZATION_SCAN.txt
+README_PUBLIC.md
+
+# Windows batch scripts
+start_app_debug.bat
